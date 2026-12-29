@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Статус бота</title>
+    <script src="https://telegram.org/js/telegram-web-app.js?65"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">Telegram Mini App</p>
+        <h1>Статус бота</h1>
+        <p id="lead" class="lead">Проверяем подключение…</p>
+      </header>
+
+      <section class="card" aria-live="polite">
+        <div class="status-row">
+          <span id="status-dot" class="dot pending" aria-hidden="true"></span>
+          <div>
+            <p class="status-label">Подключение</p>
+            <p id="connection-text" class="status-value">Ожидание данных</p>
+          </div>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt>Пользователь</dt>
+            <dd id="user-name">—</dd>
+          </div>
+          <div>
+            <dt>Платформа Telegram</dt>
+            <dd id="platform">—</dd>
+          </div>
+          <div>
+            <dt>Версия Mini App</dt>
+            <dd id="version">—</dd>
+          </div>
+          <div>
+            <dt>Тема</dt>
+            <dd id="theme">—</dd>
+          </div>
+          <div>
+            <dt>Сервер бота</dt>
+            <dd id="server-status">Проверяем…</dd>
+          </div>
+          <div>
+            <dt>Время проверки</dt>
+            <dd id="checked-at">—</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="card">
+        <h2>Что можно сделать</h2>
+        <p class="hint">
+          Это рабочий экран внутри бота: он показывает, открыто ли приложение в
+          Telegram и отвечает ли сервер бота.
+        </p>
+        <button id="refresh-btn" type="button">Обновить статус</button>
+        <button id="send-btn" type="button" class="secondary" hidden>
+          Отправить статус в чат
+        </button>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
